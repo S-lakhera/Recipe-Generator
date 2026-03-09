@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+ 
+body{
+    height: 100vh;
+    background-color: #bcb5b5d8;
+   
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   
+}
+
+.header{
+  background-image: url("https://c4.wallpaperflare.com/wallpaper/899/593/118/cuisine-food-india-indian-wallpaper-preview.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  height: 700px;
+  width: 100%;
+  filter: brightness(90%);
+  position: sticky;
+ 
+}
+.topnav{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+a{  
+    background: #5857635c;
+    color: rgb(255, 255, 255);
+    border-radius: 120px 60px 80px 40px;
+    border: 1.5px solid #5f77a3d3;
+   text-decoration:aqua;
+   text-align: center;
+   font-size: 15px;
+   font-weight:bold;
+   padding:10px;
+   margin: 15px;
+  transition: transform 0.3s ease-in-out ;
+ 
+    
+}
+  a:hover{
+    transform: scale(1.08);
+      color: #ffffffd8;
+  } 
+  .heading{
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+  }
+
+
+
+.headings{
+    display: flex;
+    justify-content: center;
+    
+}
+
+h1{ 
+    background-color: rgba(42, 90, 179, 0.295);
+    color:#ffffffe0;
+    border-radius: 8px;
+    box-shadow: 2px 1px 2px ;
+    border: 2px solid #00000086;
+    padding: 5px 50px 5px 50px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 33px;
+   margin:15px;
+  
+   font-weight:bold;
+   
+  
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    
+}
+
+
+p{ 
+    color: #ffffffe6;
+    font-size: 15px;
+    margin-bottom: 10px;
+  
+   font-weight: bold;
+}
+.btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  font-weight: bolder;
+  font-size: 4px;
+
+}
+
+button{
+  background: #ffffff5e;
+    color: rgb(0, 0, 0);
+    border-radius: 120px 60px 80px 40px;
+    border: 2px solid #ffffff;
+   text-decoration:aqua;
+   text-align: center;
+   font-size: 15px;
+   font-weight: bold;
+   padding: 15px;
+   margin: 5px;
+   font-family:'Courier New', Courier, monospace;
+  
+}
+
+
+.head1{
+    margin-top: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 5px;
+}
+img{
+    width: 300px;
+    height: 200px;
+    margin: 5px;
+}
+
+.head2{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+h2{
+   /* content: "     "; */
+    margin-top: 40PX;
+    color: #000000;
+    font-size: 50px;
+    /* border-bottom: 3px solid #ff0055; */
+
+    margin: 0;
+    padding: 0;
+    display: grid;
+    place-items: center;
+}
+h3{
+
+  margin-top: 5px;
+    color: #ffffffe8;
+    font-size: 20px;
+    font-weight: bold;
+    
+  
+}
+
+      .gallery {
+        margin-top: 330px;
+        --size: 100px;
+        display: grid;
+        grid-template-columns: repeat(6, var(--size));
+        grid-auto-rows: var(--size);
+        margin-bottom: var(--size);
+        place-items: start center;
+        gap: 5px;
+        
+        &:has(:hover) img:not(:hover),
+        &:has(:focus) img:not(:focus){
+          filter: brightness(0.5) contrast(0.5);
+        }
+      
+        & img {
+          object-fit: cover;
+          width: calc(var(--size) * 2);
+          height: calc(var(--size) * 2);
+          clip-path: path("M90,10 C100,0 100,0 110,10 190,90 190,90 190,90 200,100 200,100 190,110 190,110 110,190 110,190 100,200 100,200 90,190 90,190 10,110 10,110 0,100 0,100 10,90Z");
+          transition: clip-path 0.25s, filter 0.75s;
+          grid-column: auto / span 2;
+          border-radius: 5px;
+      
+          &:nth-child(5n - 1) { 
+            grid-column: 2 / span 2 
+          }
+      
+          &:hover,
+          &:focus {
+            clip-path: path("M0,0 C0,0 200,0 200,0 200,0 200,100 200,100 200,100 200,200 200,200 200,200 100,200 100,200 100,200 100,200 0,200 0,200 0,100 0,100 0,100 0,100 0,100Z");
+            z-index: 1;
+            transition: clip-path 0.25s, filter 0.25s;
+          }
+          
+          &:focus {
+            outline: 1px dashed black;
+            outline-offset: -5px;
+          }
+        }
+      }
+footer{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0;
+  margin-top: 10%;
+  padding: 10px;
+  background-color: #dad6d6;
+  color: rgb(0, 0, 0);
+  font-size: 1.0rem;
+  font-weight: 500;
+  text-align: center;
+  
+  
+  
+}
+  
+   

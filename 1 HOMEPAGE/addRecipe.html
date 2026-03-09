@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Form</title>
+    <link rel="stylesheet" href="addRecipe.css">
+</head>
+<body>
+    <div class="container">
+        <h3>SUGGEST YOUR RECIPE</h3>
+        <form id="recipe-form">
+            <fieldset>
+                <label for="recipe-name">Recipe Name:</label>
+                <input type="text" id="recipe-name" name="recipe-name" required>
+            </fieldset>
+            <fieldset>
+                <label for="recipe-image">Recipe Image:</label>
+                <input type="file" id="recipe-image" name="recipe-image" required>
+            </fieldset>
+            <fieldset>
+                <label for="recipe-country">Recipe Country:</label>
+                <select id="recipe-country" name="recipe-country" required>
+                    <option value="">Select a country</option>
+                    <option value="India">India</option>
+                    <option value="China">China</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Mexico">Mexico</option>
+                    <!-- Add more countries here -->
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>Recipe Category:</legend>
+                <input type="radio" id="veg" name="recipe-category" value="Veg" required>
+                <label for="veg">Veg</label>
+                <input type="radio" id="non-veg" name="recipe-category" value="Non-Veg" required>
+                <label for="non-veg">Non-Veg</label>
+            </fieldset>
+            <fieldset>
+                <label for="recipe-suggestion">Suggest Your Recipe:</label>
+                <textarea id="recipe-suggestion" name="recipe-suggestion" rows="4" required></textarea>
+            </fieldset>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
